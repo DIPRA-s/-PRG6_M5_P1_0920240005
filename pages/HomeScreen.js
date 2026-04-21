@@ -47,7 +47,7 @@ const HomeScreen = () => {
             <MaterialIcons name="person" size={40} color="#555" />
           </View>
           <View>
-            <Text style={styles.name}>Dipras</Text>
+            <Text style={styles.name}>Dicky Prasetyo</Text>
             <Text>NIM : 0920240005</Text>
             <Text>Class : RPL-2B</Text>
           </View>
